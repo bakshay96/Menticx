@@ -1,0 +1,45 @@
+# ── Dependencies ──────────────────────────────────────────────
+node_modules/
+.pnpm-store/
+
+# ── Build Outputs ──────────────────────────────────────────────
+dist/
+build/
+.next/
+out/
+
+# ── Environment Variables ──────────────────────────────────────
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+
+# ── Logs ───────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# ── OS ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDE ─────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.suo
+*.user
+
+# ── TypeScript ─────────────────────────────────────────────────
+*.tsbuildinfo
+
+# ── AWS ────────────────────────────────────────────────────────
+cloudfront_private_key.pem
+*.pem
+
+# ── Turbo ──────────────────────────────────────────────────────
+.turbo/
+
+# ── Test Coverage ──────────────────────────────────────────────
+coverage/
